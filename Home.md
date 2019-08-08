@@ -67,6 +67,7 @@ This function has two arguments.
   - This argument takes a string that contains the name of a function (Within the library, or your own).
     - Note: Instead of typing "myFunction();", you should only type "myFunction" or this will not load. Also, keep in mind that this must be a real function for the operation to pass.
   - This argument is required.  
+
 Calling this function returns true or false based on success, TextWindow must be initialized successfully in order for this function to work. Output Function will be passed with one parameter, which is the string characters within the accepted keys, (default A-Z and 0-9. This can be changed with TextWindow.ChangeAcceptedKeys();). Backspace can be used to delete the last character typed as expected, and enter will finish the command and pass the string to the specified function. If display is enabled, then the input div will be updated to contain the contents of the string that is currently stored.
 ___
 ### TextWindow.ReadKey();
