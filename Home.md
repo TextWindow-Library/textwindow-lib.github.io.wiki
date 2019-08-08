@@ -13,3 +13,7 @@ The TextWindow function doesn't have any arguments.
 If you call the TextWindow function, it will return true if the TextWindow has been initialized successfully.
 ---
 ### TextWindow.Initialize();[](#textwindow-initialize)
+The TextWindow.Initalize function has two arguments.
+- Output
+ - 1
+- Input
