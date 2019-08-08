@@ -15,5 +15,9 @@ If you call the TextWindow function, it will return true if the TextWindow has b
 ### TextWindow.Initialize();[](#textwindow-initialize)
 The TextWindow.Initalize function has two arguments.
 - Output
-  - 1
+  - This argument takes the ID of a div where functions like Write, WriteLine, and Clear will be executed.
+  - This argument is required.
 - Input
+  - This argument takes the ID of a div where functions like Read can display the currently stored data.
+  - This argument is not required.
+Calling this function returns its success, and no other functions will execute without successfully initializing the TextWindow with the exception of the TextWindow() function, which returns whether or not the TextWindow has been initialized.
