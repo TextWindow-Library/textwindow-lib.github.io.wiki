@@ -8,6 +8,7 @@ ___
 ###### [TextWindow.Initialize();](#textwindowinitialize-1)
 ###### [TextWindow.InitializeKeylogger();](#textwindowinitializekeylogger-1)
 ###### [TextWindow.Write();](#textwindowwrite-1)
+###### [TextWindow.WriteLine();(#textwindowwriteline-1)
 ___
 ### TextWindow();
 The TextWindow function doesn't have any arguments. 
@@ -31,8 +32,16 @@ ___
 ### TextWindow.Write();
 This function has one argument.
 - Text
-  - This argument should be a string, or variable with a string stored inside.
+  - This argument should be a string, or variable with a string stored inside, or HTML 5 code.
   - This argument is required.
-This function writes the input text at the end of the contents of the div selected as output during the initialization stage.
+This function writes the input *text* at the end of the contents of the div selected as output during the initialization stage.
+Calling this function returns true or false based on success, TextWindow must be initialized successfully in order for this function to work.
+___
+### TextWindow.WriteLine();
+This function has one argument.
+- Text
+  - This argument should be a string, or variable with a string stored inside, or HTML 5 code.
+  - This argument is required.
+This function writes the input *text* at the end of the contents of the div selected as output during the initialization stage followed by an html <br> tag.
 Calling this function returns true or false based on success, TextWindow must be initialized successfully in order for this function to work.
 ___
