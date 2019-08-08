@@ -4,9 +4,9 @@ ___
 ### Note: All functions will return a true or false value depending on success.
 ___
 #### Table of Contents
-###### [TextWindow();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki#textwindow-1)
-###### [TextWindow.Initialize();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki#textwindowinitialize-1)
-###### [TextWindow.InitializeKeylogger();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki#textwindowinitializekeylogger-1)
+###### [TextWindow();](#textwindow-1)
+###### [TextWindow.Initialize();](#textwindowinitialize-1)
+###### [TextWindow.InitializeKeylogger();](#textwindowinitializekeylogger-1)
 ###### [TextWindow.Write();](#textwindowwrite-1)
 ___
 ### TextWindow();
