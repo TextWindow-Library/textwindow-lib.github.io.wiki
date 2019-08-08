@@ -8,7 +8,7 @@ ___
 ###### [TextWindow.Initialize();](#textwindowinitialize-1)
 ###### [TextWindow.InitializeKeylogger();](#textwindowinitializekeylogger-1)
 ###### [TextWindow.Write();](#textwindowwrite-1)
-###### [TextWindow.WriteLine();(#textwindowwriteline-1)
+###### [TextWindow.WriteLine();](#textwindowwriteline-1)
 ___
 ### TextWindow();
 The TextWindow function doesn't have any arguments. 
