@@ -7,6 +7,7 @@ ___
 ###### [TextWindow();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki#textwindow-1)
 ###### [TextWindow.Initialize();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki#textwindowinitialize-1)
 ###### [TextWindow.InitializeKeylogger();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki#textwindowinitializekeylogger-1)
+###### [TextWindow.Write();](#textwindowwrite-1)
 ___
 ### TextWindow();
 The TextWindow function doesn't have any arguments. 
@@ -26,3 +27,12 @@ ___
 The TextWindow.InitializeKeylogger function doesn't have any arguments.
 Calling this function requires the TextWindow to be Initialized before initializing the keylogger.
 Returns true or false based on success.
+___
+### TextWindow.Write();
+This function has one argument.
+- Text
+  - This argument should be a string, or variable with a string stored inside.
+  - This argument is required.
+This function writes the input text at the end of the contents of the div selected as output during the initialization stage.
+Calling this function returns true or false based on success, TextWindow must be initialized successfully in order for this function to work.
+___
