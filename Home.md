@@ -5,13 +5,13 @@ Here, you will find the JavaScript documentation for my TextWindow Library proje
 ### Note: All functions will return a true or false value depending on success.
 ---
 #### Table of Contents
-###### [TextWindow();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki/Home#textwindow)
-###### [TextWindow.Initialize();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki/Home#textwindow-initialize)
+###### [TextWindow();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki/Home#textwindow-)
+###### [TextWindow.Initialize();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki/Home#textwindowinitialize-)
 ---
-### TextWindow(); [](#textwindow)
+### TextWindow();
 The TextWindow function doesn't have any arguments. If you call the TextWindow function, it will return true if the TextWindow has been initialized successfully.
 ---
-### TextWindow.Initialize(); [](#textwindow-initialize)
+### TextWindow.Initialize();
 The TextWindow.Initalize function has two arguments.
 - Output
   - This argument takes the ID of a div where functions like Write, WriteLine, and Clear will be executed.
