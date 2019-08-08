@@ -4,5 +4,5 @@ Here, you will find the JavaScript documentation for my TextWindow Library proje
 --
 #### Table of Contents
 ###### [TextWindow();](https://github.com/TextWindow-Library/textwindow-lib.github.io/wiki/Home#textwindow "TextWindow();")
---
+=
 TextWindow();[](#textwindow)
