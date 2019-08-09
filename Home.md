@@ -1,4 +1,4 @@
-# Welcome to the [textwindow-library.github.io](https://textwindow-library.github.io/ "Textwindow Library Github Page") wiki!
+# Welcome to the [TextWindow Library](https://textwindow-library.github.io/ "Textwindow Library Github Page") wiki!
 Here, you will find the JavaScript documentation for my TextWindow Library project.
 ___
 ### Note: All functions will return a true or false value depending on success.
