@@ -1,1 +1,10 @@
 ## Table of Contents
+###### [TextWindow();](#textwindow-1)
+###### [TextWindow.Initialize();](#textwindowinitialize-1)
+###### [TextWindow.InitializeKeylogger();](#textwindowinitializekeylogger-1)
+###### [TextWindow.Write();](#textwindowwrite-1)
+###### [TextWindow.WriteLine();](#textwindowwriteline-1)
+###### [TextWindow.Clear();](#textwindowclear-1)
+###### [TextWindow.SkipLines();](#textwindowskiplines-1)
+###### [TextWindow.Read();](#textwindowread-1)
+###### [TextWindow.ReadKey();](#textwindowreadkey-1)
