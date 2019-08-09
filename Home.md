@@ -9,6 +9,10 @@ ___
 ###### [TextWindow.InitializeKeylogger();](#textwindowinitializekeylogger-1)
 ###### [TextWindow.Write();](#textwindowwrite-1)
 ###### [TextWindow.WriteLine();](#textwindowwriteline-1)
+###### [TextWindow.Clear();](#textwindowclear-1)
+###### [TextWindow.SkipLines();](#textwindowskiplines-1)
+###### [TextWindow.Read();](#textwindowread-1)
+###### [TextWindow.ReadKey();](#textwindowreadkey-1)
 ___
 ### TextWindow();
 The TextWindow function doesn't have any arguments. 
